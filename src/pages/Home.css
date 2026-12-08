@@ -1,0 +1,36 @@
+
+.home {
+  min-height: 85vh;
+}
+
+.hero {
+  text-align: center;
+  padding: 130px 20px;
+  background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #312e81;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #4338ca;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-btn:hover {
+  background: #312e81;
+}

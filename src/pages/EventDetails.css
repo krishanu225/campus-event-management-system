@@ -1,0 +1,42 @@
+
+.event-details {
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.event-details h1 {
+  color: #312e81;
+  margin-bottom: 25px;
+}
+
+.event-details p {
+  color: #555;
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+.event-details h3 {
+  margin-top: 30px;
+}
+
+.register-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 24px;
+  background: #4338ca;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.details-image {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}

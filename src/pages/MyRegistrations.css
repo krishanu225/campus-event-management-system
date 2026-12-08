@@ -1,0 +1,78 @@
+
+.my-registrations {
+  padding: 50px 7%;
+  min-height: 85vh;
+  background: #f8f9ff;
+}
+
+.my-registrations h1 {
+  color: #312e81;
+  font-size: 36px;
+}
+
+.my-registrations > p {
+  color: #666;
+  margin-top: 10px;
+}
+
+.registration-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.registration-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.registration-card h2 {
+  color: #312e81;
+  margin-bottom: 18px;
+}
+
+.registration-card p {
+  margin: 12px 0;
+  color: #555;
+}
+
+.registration-card button {
+  margin-top: 15px;
+  padding: 11px 18px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.registration-card button:hover {
+  background: #b91c1c;
+}
+
+.empty-registration {
+  margin-top: 40px;
+  padding: 40px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+}
+
+.empty-registration h2 {
+  color: #312e81;
+  margin-bottom: 12px;
+}
+
+.empty-registration p {
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .registration-list {
+    grid-template-columns: 1fr;
+  }
+}

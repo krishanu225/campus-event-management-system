@@ -1,0 +1,128 @@
+
+.admin-dashboard {
+  min-height: 85vh;
+  padding: 50px 7%;
+  background: #f8f9ff;
+}
+
+.admin-dashboard > h1 {
+  color: #312e81;
+  font-size: 36px;
+}
+
+.admin-dashboard > p {
+  color: #666;
+  margin-top: 10px;
+}
+
+.admin-content {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 30px;
+  margin-top: 35px;
+  align-items: start;
+}
+
+.admin-form,
+.admin-event-list {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.admin-form h2,
+.admin-event-list h2 {
+  color: #312e81;
+  margin-bottom: 20px;
+}
+
+.admin-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-form input,
+.admin-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.admin-form button,
+.admin-buttons button {
+  padding: 11px 16px;
+  background: #4338ca;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.admin-form button:hover,
+.admin-buttons button:hover {
+  background: #312e81;
+}
+
+.admin-form .cancel-edit {
+  background: #64748b;
+}
+
+.admin-event-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-event-card h3 {
+  color: #312e81;
+  margin-bottom: 8px;
+}
+
+.admin-event-card p {
+  color: #666;
+  margin: 5px 0;
+}
+
+.admin-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-buttons .delete-btn {
+  background: #dc2626;
+}
+
+.admin-buttons .delete-btn:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 850px) {
+  .admin-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .admin-event-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.admin-form textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  resize: vertical;
+}
